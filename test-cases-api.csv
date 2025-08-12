@@ -1,0 +1,9 @@
+ID;Endpoint;Méthode;Données envoyées;Statut attendu;Réponse attendue;Résultat
+TC001;/productsList;GET;-;200 OK;Liste complète des produits;À tester
+TC002;/brandsList;GET;-;200 OK;Liste des marques disponibles;À tester
+TC003;/searchProduct;GET;search_product=Dress;200 OK;"Produits contenant ""Dress"" dans le nom";À tester
+TC004;/searchProduct;GET;search_product=xxxxxxx;200 OK;"Liste vide ou message ""no results""";À tester
+TC005;/createAccount;POST;Données valides (nom, email);200 OK;"Message ""Account created successfully""";À tester
+TC006;/createAccount;POST;Email existant;400/409;"Message d’erreur ""Email already exists""";À tester
+TC007;/deleteAccount;DELETE;Données d’un compte existant;200 OK;"Message ""Account deleted successfully"" (si dispo)";À tester
+TC008;/deleteAccount;DELETE;Données invalides;400/404;"Message d’erreur ""Account not found""";À tester

@@ -1,0 +1,195 @@
+{
+	"info": {
+		"_postman_id": "fdb4572b-551d-4848-abd5-a78852d59bd4",
+		"name": "AutomationExercise API – Tests Manuels",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "43560093",
+		"_collection_link": "https://ichraftester.postman.co/workspace/c0c4429b-eb56-49b1-8c73-9107506b734d/collection/43560093-fdb4572b-551d-4848-abd5-a78852d59bd4?action=share&source=collection_link&creator=43560093"
+	
+	},
+	"variable": [
+    {
+        "key": "base_url",
+        "value": "https://automationexercise.com/api"
+    }
+],
+	"item": [
+		{
+			"name": "GET /productsList",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/productsList",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"productsList"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET /brandsList",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/brandsList",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"brandsList"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST /searchProduct",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "search_product",
+							"value": "\"dress\"",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{base_url}}/searchProduct",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"searchProduct"
+					],
+					"query": [
+						{
+							"key": "",
+							"value": "",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST /createAccount",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "firstname",
+							"value": "IchrafTest",
+							"type": "text"
+						},
+						{
+							"key": "email ",
+							"value": "IchrafTest@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "Ichraf123*",
+							"type": "text"
+						},
+						{
+							"key": "name",
+							"value": "Ichraf",
+							"type": "text"
+						},
+						{
+							"key": "lastname",
+							"value": "Ouhibi",
+							"type": "text"
+						},
+						{
+							"key": "address1",
+							"value": "Sousse",
+							"type": "text"
+						},
+						{
+							"key": "country",
+							"value": "Tunisia",
+							"type": "text"
+						},
+						{
+							"key": "state",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "city",
+							"value": "Tunis",
+							"type": "text"
+						},
+						{
+							"key": "zipcode",
+							"value": "4023",
+							"type": "text"
+						},
+						{
+							"key": "mobile_number",
+							"value": "50065721",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{base_url}}/createAccount",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"createAccount"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE /deleteAccount",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "email",
+							"value": "IchrafTest@gmail.com",
+							"type": "text"
+						},
+						{
+							"key": "password",
+							"value": "Ichraf123*",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{base_url}}/deleteAccount",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"deleteAccount"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
